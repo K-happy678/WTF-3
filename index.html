@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Practical-3 </title>
+</head>
+<body>
+
+    <h1> Secure Bank Ltd. </h1>
+    <h3> Online Banking Calculator </h3>
+
+    <h2>1. Loan Eligibility </h2>
+    <input type="number" id="income" placeholder="Monthly Income">
+    <input type="number" id="existingEMI" placeholder="Existing EMI">
+    <button onclick="checkEligibility()">Check Eligibility</button>
+    <p id="loanResult"></p>
+
+    <hr>
+
+    <h2>2. EMI Calculator</h2>
+    <input type="number" id="principal" placeholder="Loan Amount">
+    <input type="number" id="rate" placeholder="Interest Rate (%)">
+    <input type="number" id="years" placeholder="Loan Tenure (Years)">
+    <button onclick="calculateEMI()"> Calculate EMI </button>
+    <p id="emiResult"></p>
+
+    <hr>
+
+    <h2>3. Interest Calculator</h2>
+    <input type="number" id="amount" placeholder="Principal Amount">
+    <input type="number" id="interestRate" placeholder="Interest Rate (%)">
+    <input type="number" id="time" placeholder="Time (Years)">
+
+    <select id="interestType">
+        <option value="simple"> Simple Interest </option>
+        <option value="compound"> Compound Interest </option>
+    </select>
+
+    <button onclick="calculateInterest()"> Calculate Interest </button>
+    <p id="interestResult"></p>
+
+    <hr>
+
+    <h2> 4. Account Utilities </h2>
+    <p> Initial Balance: ₹10,000 </p>
+
+    <input type="number" id="transactionAmount" placeholder="Enter Amount">
+
+    <button onclick="deposit()"> Deposit </button>
+    <button onclick="withdraw()"> Withdraw </button>
+
+    <p id="balanceResult"></p>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
